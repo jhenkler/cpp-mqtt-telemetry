@@ -1,0 +1,18 @@
+# ---- Build dirctories ----
+build
+
+# ---- Config ----
+config/config.json
+
+# ---- Mqtt ----
+mqtt/config/config
+mqtt/config/log
+mqtt/config/pwfile
+mqtt/config/mosquitto.conf
+
+# ---- VScode ----
+.vscode/
+
+# ---- Logs ----
+*.log
+logs/

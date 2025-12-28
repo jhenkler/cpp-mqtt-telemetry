@@ -1,0 +1,15 @@
+{
+    "log_level": "info", 
+    "broker": {
+        "host": "localhost",
+        "port": 1883,
+        "keepalive_s": 60
+    },
+    "client_id": "pi-sim-01",
+    "interval_ms": 1000,
+    "qos": 1,
+    "retain": false,
+    "metrics": [
+        { "name": "temperature", "unit": "C", "start": 20.0, "step": 0.25, "topic_suffix": "temp"}
+    ]
+}
